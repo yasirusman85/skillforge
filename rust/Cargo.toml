@@ -1,0 +1,8 @@
+﻿[package]
+name = "skillforge"
+version = "0.1.0"
+edition = "2021"
+description = "Fast skill scanner for SKILL.md files"
+license = "MIT"
+
+[dependencies]

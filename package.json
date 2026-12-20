@@ -1,0 +1,26 @@
+﻿{
+  "name": "skillforge",
+  "version": "0.1.0",
+  "description": "Build, validate, test, and package reusable AI agent skills",
+  "type": "module",
+  "bin": { "skillforge": "dist/src/cli.js" },
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "cli": "node dist/src/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": ["ai-agents", "skills", "skill-md", "lint", "developer-tools", "cli", "agent-skills"],
+  "author": "SkillForge contributors",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/yasirusman85/skillforge.git" },
+  "bugs": { "url": "https://github.com/yasirusman85/skillforge/issues" },
+  "homepage": "https://github.com/yasirusman85/skillforge#readme",
+  "engines": { "node": ">=20" },
+  "devDependencies": { "@types/node": "^22.10.0", "typescript": "^5.7.0" },
+  "sideEffects": false
+}
